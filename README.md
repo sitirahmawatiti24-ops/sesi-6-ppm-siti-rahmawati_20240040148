@@ -77,7 +77,7 @@ flutter test
 
 
 ### SnackBar setelah pengumuman berhasil dibuat
-![Uploading Screenshot 2026-11-29 063423.png…]()
+<img width="1535" height="815" alt="Screenshot 2026-11-29 063423" src="https://github.com/user-attachments/assets/529acda2-e31f-4448-aeae-916f9a346776" />
 
 
 ### Pesan error saat internet mati
