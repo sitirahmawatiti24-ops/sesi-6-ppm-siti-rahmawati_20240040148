@@ -66,22 +66,23 @@ flutter test
 ## Screenshot
 
 ### Home Screen
-![Home Screen](screenshots/01_home.png)
+<img width="1535" height="821" alt="Screenshot 2026-11-29 063246" src="https://github.com/user-attachments/assets/86c1ae6c-30dd-4a3f-9250-bb9f5b8e51ea" />
 
 ### Detail Screen
-![Detail Screen](screenshots/02_detail.png)
+<img width="1535" height="817" alt="Screenshot 2026-11-29 063310" src="https://github.com/user-attachments/assets/38c45b09-8e2f-42d1-98bb-ec07f29cb762" />
+
 
 ### Add Post Screen
-![Add Post Screen](screenshots/03_add_post.png)
+<img width="1535" height="817" alt="Screenshot 2026-11-29 063411" src="https://github.com/user-attachments/assets/9140aec5-bb57-4092-9a5c-27775b87c40f" />
 
-### Validasi Form
-![Validasi Form](screenshots/04_validasi.png)
 
 ### SnackBar setelah pengumuman berhasil dibuat
-![SnackBar](screenshots/05_snackbar.png)
+![Uploading Screenshot 2026-11-29 063423.png…]()
+
 
 ### Pesan error saat internet mati
-![Error internet mati](screenshots/06_error_offline.png)
+<img width="1535" height="821" alt="Screenshot 2026-11-29 063453" src="https://github.com/user-attachments/assets/7719d9af-efe2-4e10-a948-71cfaf3cb8a3" />
+
 
 ## Catatan
 
@@ -90,5 +91,5 @@ flutter test
 
 ## Pembuat
 
-Nama: ____________________  
-NIM: ____________________
+Nama: Siti Rahmaawati
+NIM: 20240040148
